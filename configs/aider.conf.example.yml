@@ -1,0 +1,7 @@
+# Managed by lai-dev-env when generated under ~/.config/lai-dev-env.
+model: ollama/qwen2.5-coder:7b-instruct
+weak-model: null
+auto-commits: false
+dirty-commits: false
+analytics-disable: true
+show-model-warnings: false
